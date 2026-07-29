@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Saya</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      body {
+        background: #f4f4f4;
+        color: #333;
+        scroll-behavior: smooth;
+      }
+
+      header {
+        background: #0d6efd;
+        color: white;
+        padding: 15px 0;
+        position: sticky;
+        top: 0;
+      }
+
+      nav {
+        width: 90%;
+        margin: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+      }
+
+      nav ul li {
+        margin-left: 20px;
+      }
+
+      nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      nav ul li a:hover {
+        color: yellow;
+      }
+
+      .hero {
+        height: 90vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        background: linear-gradient(to right, #0d6efd, #00b4db);
+        color: white;
+      }
+
+      .hero h1 {
+        font-size: 50px;
+      }
+
+      .hero p {
+        margin: 20px 0;
+        font-size: 20px;
+      }
+
+      .btn {
+        background: white;
+        color: #0d6efd;
+        padding: 12px 25px;
+        text-decoration: none;
+        border-radius: 30px;
+        font-weight: bold;
+      }
+
+      section {
+        width: 90%;
+        margin: 50px auto;
+      }
+
+      h2 {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #0d6efd;
+      }
+
+      .about {
+        text-align: center;
+        line-height: 30px;
+      }
+
+      .skills {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+
+      .skill {
+        background: white;
+        padding: 20px;
+        width: 180px;
+        text-align: center;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+      }
+
+      .card {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+      }
+
+      .card-body {
+        padding: 20px;
+      }
+
+      .contact {
+        text-align: center;
+      }
+
+      .contact p {
+        margin: 10px;
+      }
+
+      footer {
+        background: #0d6efd;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 50px;
+      }
+
+      .hamburger {
+        display: none;
+        background: none;
+        border: none;
+        font-size: 28px;
+        color: white;
+        cursor: pointer;
+      }
+
+      @media (max-width: 768px) {
+        nav {
+          flex-direction: column;
+        }
+
+        .hamburger {
+          display: block;
+          align-self: flex-end;
+          position: absolute;
+          top: 15px;
+          right: 5%;
+        }
+
+        nav ul {
+          display: none;
+          margin-top: 15px;
+          flex-wrap: wrap;
+          justify-content: center;
+          width: 100%;
+        }
+
+        nav ul.show {
+          display: flex;
+        }
+
+        .hero h1 {
+          font-size: 35px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <h2>My Portfolio</h2>
+
+        <button class="hamburger" id="hamburger">&#9776;</button>
+
+        <ul id="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#skill">Skill</a></li>
+          <li><a href="#project">Project</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero" id="home">
+      <h1>Halo, Saya Dhefy</h1>
+
+      <p>Web Developer | UI Designer | Programmer</p>
+
+      <a href="#project" class="btn">Lihat Project</a>
+    </section>
+
+    <section id="about">
+      <h2>Tentang Saya</h2>
+
+      <div class="about">
+        <p>
+          Saya adalah seorang programmer yang memiliki minat dalam pengembangan
+          website menggunakan HTML, CSS, JavaScript, PHP, dan MySQL. Saya senang
+          membuat website yang modern, responsif, dan mudah digunakan.
+        </p>
+        <br>
+      </div>
+
+      <div class="projects">
+        <div class="card">
+          <img src="https://picsum.photos/400/250?1" />
+
+          <div class="card-body">
+            <h3>Website Pengaduan</h3>
+
+            <p>Sistem pengaduan masyarakat berbasis PHP dan MySQL.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://picsum.photos/400/250?2" />
+
+          <div class="card-body">
+            <h3>Website Wisata</h3>
+
+            <p>Aplikasi pemesanan paket wisata online.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://picsum.photos/400/250?3" />
+
+          <div class="card-body">
+            <h3>Dashboard Admin</h3>
+
+            <p>Dashboard modern menggunakan HTML, CSS, JavaScript dan PHP.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skill">
+      <h2>Keahlian</h2>
+
+      <div class="skills">
+        <div class="skill">
+          <h3>HTML</h3>
+          <p>70%</p>
+        </div>
+
+        <div class="skill">
+          <h3>CSS</h3>
+          <p>55%</p>
+        </div>
+
+        <!-- <div class="skill">
+          <h3>JavaScript</h3>
+          <p>80%</p>
+        </div> -->
+
+        <div class="skill">
+          <h3>PHP</h3>
+          <p>65%</p>
+        </div>
+
+        <div class="skill">
+          <h3>MySQL</h3>
+          <p>65%</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="project">
+      <h2>Project Saya</h2>
+
+      <div class="projects">
+        <div class="card">
+          <img src="https://picsum.photos/400/250?1" />
+
+          <div class="card-body">
+            <h3>Website Pengaduan</h3>
+
+            <p>Sistem pengaduan masyarakat berbasis PHP dan MySQL.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://picsum.photos/400/250?2" />
+
+          <div class="card-body">
+            <h3>Website Wisata</h3>
+
+            <p>Aplikasi pemesanan paket wisata online.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://picsum.photos/400/250?3" />
+
+          <div class="card-body">
+            <h3>Dashboard Admin</h3>
+
+            <p>Dashboard modern menggunakan HTML, CSS, JavaScript dan PHP.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Kontak</h2>
+
+      <div class="contact">
+        <p>Email : dhefy@email.com</p>
+
+        <p>WhatsApp : 0812-xxxx-xxxx</p>
+
+        <p>Instagram : @username</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 My Portfolio | Dibuat dengan HTML & CSS</p>
+    </footer>
+
+    <script>
+      const hamburger = document.getElementById("hamburger");
+      const navMenu = document.getElementById("nav-menu");
+
+      hamburger.addEventListener("click", () => {
+        navMenu.classList.toggle("show");
+      });
+
+      document.querySelectorAll("nav a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navMenu.classList.remove("show");
+        });
+      });
+
+      const sections = document.querySelectorAll("section[id]");
+      const navLinks = document.querySelectorAll("nav ul li a");
+
+      function highlightNav() {
+        let current = "";
+        sections.forEach((section) => {
+          const top = section.offsetTop - 500;
+          if (window.scrollY >= top) {
+            current = section.getAttribute("id");
+          }
+        });
+        navLinks.forEach((link) => {
+          link.style.color =
+            link.getAttribute("href") === "#" + current ? "yellow" : "";
+        });
+      }
+
+      window.addEventListener("scroll", highlightNav);
+
+      const revealEls = document.querySelectorAll("section");
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.style.opacity = "1";
+              entry.target.style.transform = "translateY(0)";
+            }
+          });
+        },
+        { threshold: 0.15 },
+      );
+
+      revealEls.forEach((el) => {
+        if (el.id !== "home") {
+          el.style.opacity = "0";
+          el.style.transform = "translateY(10px)";
+          el.style.transition = "opacity 0.6s ease, transform 0.6s ease";
+          revealObserver.observe(el);
+        }
+      });
+    </script>
+  </body>
+</html>
